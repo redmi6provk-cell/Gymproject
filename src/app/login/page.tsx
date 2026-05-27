@@ -52,7 +52,7 @@ export default function LoginPage() {
   if (authLoading || user) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-slate-50">
-        <div className="h-12 w-12 animate-spin rounded-full border-4 border-emerald-500/20 border-t-emerald-500"></div>
+        <div className="h-12 w-12 animate-spin rounded-full border-4 border-rose-500/20 border-t-rose-500"></div>
       </div>
     );
   }
@@ -60,34 +60,30 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen bg-slate-50 flex flex-col">
       <Navbar />
-      <main className="relative flex-1 flex items-center justify-center overflow-hidden px-4 py-12 sm:px-6 lg:px-8">
-        {/* Decorative background blobs */}
-        <div className="absolute top-1/4 left-1/4 -z-10 h-72 w-72 -translate-x-1/2 rounded-full bg-emerald-500/5 blur-[100px]" />
-        <div className="absolute bottom-1/4 right-1/4 -z-10 h-72 w-72 translate-x-1/2 rounded-full bg-teal-500/5 blur-[100px]" />
-
+      <main className="relative flex-1 flex items-center justify-center px-4 py-12 sm:px-6 lg:px-8">
         <div className="w-full max-w-md">
           <div className="flex flex-col items-center text-center">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 shadow-[0_4px_12px_rgba(16,185,129,0.2)]">
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-rose-500 border-[3.5px] border-slate-950 shadow-[3.5px_3.5px_0px_0px_#0f172a]">
               <Dumbbell className="h-7 w-7 text-white stroke-[2.5]" />
             </div>
-            <h1 className="mt-6 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            <h1 className="mt-6 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">
               FIT GYM
             </h1>
-            <p className="mt-2 text-sm text-slate-500">
+            <p className="mt-1 text-sm font-bold text-slate-500 uppercase tracking-wide">
               Client Management Console
             </p>
           </div>
 
-          <div className="mt-8 animate-fade-in">
-            <div className="glass-panel rounded-2xl p-8 bg-white/90 border border-slate-200/80 shadow-xl">
+          <div className="mt-8">
+            <div className="brutal-panel p-8">
               <form onSubmit={handleLogin} className="space-y-6">
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-500">
                     Admin Email
                   </label>
                   <div className="relative mt-2">
-                    <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-                      <Mail className="h-5 w-5 text-slate-400" />
+                    <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4">
+                      <Mail className="h-5 w-5 text-slate-450" />
                     </div>
                     <input
                       type="email"
@@ -95,18 +91,18 @@ export default function LoginPage() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="admin@gmail.com"
-                      className="block w-full rounded-xl border border-slate-200 bg-slate-50/50 py-3 pl-10 pr-4 text-slate-900 placeholder-slate-400 transition duration-200 focus:border-emerald-500 focus:bg-white focus:outline-none focus:ring-1 focus:ring-emerald-500"
+                      className="brutal-input w-full pl-11"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  <label className="block text-xs font-extrabold uppercase tracking-wider text-slate-500">
                     Password
                   </label>
                   <div className="relative mt-2">
-                    <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-                      <Lock className="h-5 w-5 text-slate-400" />
+                    <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4">
+                      <Lock className="h-5 w-5 text-slate-450" />
                     </div>
                     <input
                       type="password"
@@ -114,7 +110,7 @@ export default function LoginPage() {
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
                       placeholder="••••••••"
-                      className="block w-full rounded-xl border border-slate-200 bg-slate-50/50 py-3 pl-10 pr-4 text-slate-900 placeholder-slate-400 transition duration-200 focus:border-emerald-500 focus:bg-white focus:outline-none focus:ring-1 focus:ring-emerald-500"
+                      className="brutal-input w-full pl-11"
                     />
                   </div>
                 </div>
@@ -123,30 +119,30 @@ export default function LoginPage() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="group relative flex w-full justify-center rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 py-3.5 text-sm font-bold text-white transition-all duration-200 hover:from-emerald-600 hover:to-teal-700 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2 focus:ring-offset-slate-100 disabled:opacity-50 shadow-md shadow-emerald-500/10 cursor-pointer"
+                    className="brutal-btn-primary w-full py-3.5 text-sm gap-2 disabled:opacity-50"
                   >
                     {loading ? (
                       <div className="h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent"></div>
                     ) : (
-                      <span className="flex items-center gap-2">
+                      <>
                         Sign In to Console
-                        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                      </span>
+                        <ArrowRight className="h-4 w-4" />
+                      </>
                     )}
                   </button>
                 </div>
 
                 <div className="relative flex py-1 items-center">
-                  <div className="flex-grow border-t border-slate-200"></div>
-                  <span className="flex-shrink mx-4 text-slate-400 text-[10px] font-bold uppercase tracking-widest">Or</span>
-                  <div className="flex-grow border-t border-slate-200"></div>
+                  <div className="flex-grow border-t-2 border-slate-200"></div>
+                  <span className="flex-shrink mx-4 text-slate-400 text-[10px] font-extrabold uppercase tracking-widest">Or</span>
+                  <div className="flex-grow border-t-2 border-slate-200"></div>
                 </div>
 
                 <div>
                   <button
                     type="button"
                     onClick={signInAsDemo}
-                    className="w-full justify-center rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 py-3 text-xs font-bold text-slate-700 transition duration-150 flex items-center gap-2 cursor-pointer shadow-sm"
+                    className="brutal-btn-secondary w-full py-3 text-xs gap-2"
                   >
                     Explore as Guest (Demo Mode)
                   </button>
@@ -154,9 +150,9 @@ export default function LoginPage() {
               </form>
             </div>
             
-            <div className="mt-6 rounded-xl border border-slate-200 bg-white/60 p-4 text-center shadow-sm">
-              <p className="text-xs text-slate-500 leading-relaxed">
-                To configure access, run the schema script in Supabase, create an admin account in your Auth dashboard, and add your API credentials to <code className="text-emerald-600">.env.local</code>.
+            <div className="mt-6 rounded-2xl border-2 border-slate-950 bg-white p-4 text-center shadow-[3px_3px_0px_0px_#0f172a]">
+              <p className="text-xs text-slate-650 leading-relaxed font-semibold">
+                To configure access, run the schema script in Supabase, create an admin account in your Auth dashboard, and add your API credentials to <code className="text-rose-600 font-bold">.env.local</code>.
               </p>
             </div>
           </div>

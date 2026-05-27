@@ -60,4 +60,98 @@ body {
   background: rgba(15, 23, 42, 0.3);
 }
 
+/* Neo-Brutalist Premium UI Style Tokens */
+.brutal-card {
+  background-color: #ffffff;
+  border: 3px solid #0f172a;
+  border-radius: 16px;
+  box-shadow: 4px 4px 0px 0px #0f172a;
+  transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brutal-card:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 5.5px 5.5px 0px 0px #0f172a;
+}
+
+.brutal-panel {
+  background-color: #ffffff;
+  border: 3px solid #0f172a;
+  border-radius: 20px;
+  box-shadow: 6px 6px 0px 0px #0f172a;
+}
+
+.brutal-btn-primary {
+  background-color: #f43f5e; /* rose-500 */
+  color: #ffffff;
+  border: 3px solid #0f172a;
+  border-radius: 12px;
+  box-shadow: 3.5px 3.5px 0px 0px #0f172a;
+  font-weight: 800;
+  transition: all 0.1s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.brutal-btn-primary:hover {
+  transform: translate(1px, 1px);
+  box-shadow: 2.5px 2.5px 0px 0px #0f172a;
+}
+
+.brutal-btn-primary:active {
+  transform: translate(3.5px, 3.5px);
+  box-shadow: 0px 0px 0px 0px #0f172a;
+}
+
+.brutal-btn-secondary {
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 3px solid #0f172a;
+  border-radius: 12px;
+  box-shadow: 3.5px 3.5px 0px 0px #0f172a;
+  font-weight: 700;
+  transition: all 0.1s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.brutal-btn-secondary:hover {
+  transform: translate(1px, 1px);
+  box-shadow: 2.5px 2.5px 0px 0px #0f172a;
+}
+
+.brutal-btn-secondary:active {
+  transform: translate(3.5px, 3.5px);
+  box-shadow: 0px 0px 0px 0px #0f172a;
+}
+
+.brutal-input {
+  background-color: #ffffff;
+  border: 3px solid #0f172a;
+  border-radius: 12px;
+  color: #0f172a;
+  padding: 10px 16px;
+  transition: all 0.12s ease;
+}
+
+.brutal-input:focus {
+  outline: none;
+  background-color: #fff1f2; /* rose-50 */
+  box-shadow: 2px 2px 0px 0px #0f172a;
+}
+
+.brutal-badge {
+  border: 2px solid #0f172a;
+  border-radius: 9999px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+}
+
+
 
